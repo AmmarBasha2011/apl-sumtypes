@@ -1,0 +1,20 @@
+{
+  "name": "sumtypes",
+  "package": "sumtypes",
+  "version": "1.0.0",
+  "title": "مكتبة sumtypes — مكتبة sumtypes للغة APL للغة APL",
+  "description": "مكتبة sumtypes للغة APL. كلمات عربية للغة APL تلف حزمة sumtypes.",
+  "entry": "sumtypes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sumtypes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sumtypes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sumtypes"
+}
